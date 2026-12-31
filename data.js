@@ -43,16 +43,16 @@ window.APP_DATA = {
   // resetOn は暦月ではなく契約日基準（毎月18日ごろ）。
   apiQuota: {
     route: {
-      remaining: 462, // [AUTO-QUOTA-ROUTE-REMAINING]
+      remaining: 461, // [AUTO-QUOTA-ROUTE-REMAINING]
       limit: 500, // [AUTO-QUOTA-ROUTE-LIMIT]
       resetOn: "2027-01-18", // [AUTO-QUOTA-ROUTE-RESET]
-      checked: "2026-12-31", // [AUTO-QUOTA-ROUTE-CHECKED]
+      checked: "2027-01-01", // [AUTO-QUOTA-ROUTE-CHECKED]
     },
     spot: {
-      remaining: 472, // [AUTO-QUOTA-SPOT-REMAINING]
+      remaining: 471, // [AUTO-QUOTA-SPOT-REMAINING]
       limit: 500, // [AUTO-QUOTA-SPOT-LIMIT]
       resetOn: "2027-01-18", // [AUTO-QUOTA-SPOT-RESET]
-      checked: "2026-12-31", // [AUTO-QUOTA-SPOT-CHECKED]
+      checked: "2027-01-01", // [AUTO-QUOTA-SPOT-CHECKED]
     },
   },
 };
